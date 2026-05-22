@@ -1,6 +1,6 @@
 {
   "name": "bug-fix-agent",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Automatically fix bugs from Google Docs, Notion, Jira and Trello using AI and open GitHub PRs",
   "main": "src/agent/index.js",
   "bin": {
