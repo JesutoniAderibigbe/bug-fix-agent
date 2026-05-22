@@ -1,0 +1,38 @@
+{
+  "name": "bug-fix-agent",
+  "version": "1.0.1",
+  "description": "Automatically fix bugs from Google Docs, Notion, Jira and Trello using AI and open GitHub PRs",
+  "main": "src/agent/index.js",
+  "bin": {
+    "bug-fix-agent": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node src/agent/index.js",
+    "init": "node bin/cli.js init"
+  },
+  "keywords": [
+    "flutter",
+    "bug",
+    "ai",
+    "claude",
+    "gemini",
+    "automation",
+    "github",
+    "notion",
+    "jira",
+    "trello",
+    "google-docs"
+  ],
+  "author": "Jesutoni Aderibigbe",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@google/generative-ai": "^0.21.0",
+    "@octokit/rest": "^21.0.0",
+    "axios": "^1.6.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.0.0",
+    "googleapis": "^144.0.0",
+    "inquirer": "^8.2.7"
+  }
+}
